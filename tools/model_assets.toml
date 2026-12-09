@@ -1,0 +1,153 @@
+# Pinned Windows runtime, weights and model cards. Each source URL includes its version.
+# A 40-character digest is a Git blob ID. Other digests are SHA-256.
+# range_size enables verified HTTP Range downloads for large Hugging Face files.
+default = ["runtime", "whisper-turbo", "hy-mt3-7b", "hy-mt3-1.8b", "qwen3-4b"]
+
+[[source]]
+group = "runtime"
+url = "https://github.com/ggml-org/llama.cpp/releases/download/b12833/"
+files = [
+    { path = "runtime/downloads/llama-b12833-bin-win-cuda-13.5-x64.zip", digest = "ba2ffb3777420f3a9dc3d1276034b0d3ec4a5a5867fe1e86cb16da3c1bc11161" },
+    { path = "runtime/downloads/cudart-llama-bin-win-cuda-13.5-x64.zip", digest = "c2bf4cc202bfbaaa7a0b75f5082457c3811326947bb216059b72839d844e9cba" },
+]
+
+[[source]]
+group = "whisper-turbo"
+url = "https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/"
+files = [
+    { path = "models/whisper/config.json", digest = "0351d1d6870005e865747b781b5d7c23ea0459cd" },
+    { path = "models/whisper/README.md", digest = "284b65fb822d8d95331b288fc2af14bc28ce3db7" },
+    { path = "models/whisper/preprocessor_config.json", digest = "931c77a740890c46365c7ae0c9d350ba3cca908f" },
+    { path = "models/whisper/tokenizer.json", digest = "17456db595adc78a973f97d69d8cb50bc87c0b1c" },
+    { path = "models/whisper/vocabulary.json", digest = "0adcd01e7c237205d593b707e66dd5d7bc785d2d" },
+    { path = "models/whisper/model.bin", digest = "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da", range_size = 1617884929 },
+]
+
+[[source]]
+group = "whisper-turbo-german"
+url = "https://huggingface.co/jimmymeister/whisper-large-v3-turbo-german-ct2/resolve/cf135709e07f448230f9664393be5fe338d83ab3/"
+files = [
+    { path = "models/whisper-large-v3-turbo-german/README.md", digest = "048a0bfa9a6cdcc668b8514deaf36856b2139926" },
+    { path = "models/whisper-large-v3-turbo-german/config.json", digest = "0351d1d6870005e865747b781b5d7c23ea0459cd" },
+    { path = "models/whisper-large-v3-turbo-german/model.bin", digest = "5cbf337ed600d7c58100c131943827350ae866dfabdfb4c0ae80ef44bfe6d6e2", range_size = 1617884929 },
+    { path = "models/whisper-large-v3-turbo-german/preprocessor_config.json", digest = "931c77a740890c46365c7ae0c9d350ba3cca908f" },
+    { path = "models/whisper-large-v3-turbo-german/tokenizer.json", digest = "17456db595adc78a973f97d69d8cb50bc87c0b1c" },
+    { path = "models/whisper-large-v3-turbo-german/vocabulary.json", digest = "0adcd01e7c237205d593b707e66dd5d7bc785d2d" },
+]
+
+[[source]]
+group = "whisper-large-v3"
+url = "https://huggingface.co/Systran/faster-whisper-large-v3/resolve/edaa852ec7e145841d8ffdb056a99866b5f0a478/"
+files = [
+    { path = "models/whisper-large-v3/README.md", digest = "a84bfa7f20cac02ea5a99efa5eaf687ad58c1caf" },
+    { path = "models/whisper-large-v3/config.json", digest = "75336feae814999bae6ccccdecf177639ffc6f9d" },
+    { path = "models/whisper-large-v3/model.bin", digest = "69f74147e3334731bc3a76048724833325d2ec74642fb52620eda87352e3d4f1", range_size = 3087284237 },
+    { path = "models/whisper-large-v3/preprocessor_config.json", digest = "931c77a740890c46365c7ae0c9d350ba3cca908f" },
+    { path = "models/whisper-large-v3/tokenizer.json", digest = "3a5e2ba63acdcac9a19ba56cf9bd27f185bfff61" },
+    { path = "models/whisper-large-v3/vocabulary.json", digest = "0adcd01e7c237205d593b707e66dd5d7bc785d2d" },
+]
+
+[[source]]
+group = "moonshine-de"
+url = "https://download.moonshine.ai/model/small-streaming-de/quantized_26_08_24/"
+files = [
+    { path = "models/moonshine-small-streaming-de/adapter.ort", digest = "be438a3eb12ba3697a9e474d20f899e52d8e27b43a6fc4c4c809d2a099646744" },
+    { path = "models/moonshine-small-streaming-de/cross_kv.ort", digest = "0c329cbf001bebbb9e34835e95676b9eb29e010405da46f65af511b8da16620e" },
+    { path = "models/moonshine-small-streaming-de/decoder_kv.ort", digest = "7da8ac9a1da2a486158ccde88c756fd876bf7f11ef1c2ba14b80e8edcd30028c" },
+    { path = "models/moonshine-small-streaming-de/encoder.ort", digest = "f31ef482f940e23af87906aeec986bf2e0a4862cad577bbc745264caab5a1858" },
+    { path = "models/moonshine-small-streaming-de/frontend.model.ort", digest = "a93453223d93aa41d21691568cde3a01125fe00710a5f7004a825e1a322d3025" },
+    { path = "models/moonshine-small-streaming-de/frontend.weights.ort", digest = "8b417e2e0ee762e34d7163d24383823bb8bd1d037fb6966c32b3f86a3de4961f" },
+    { path = "models/moonshine-small-streaming-de/streaming_config.json", digest = "12d16c7f5ea6734d197b79baf47914ea7e996d6fca8d303a19aca10d0617cecc" },
+    { path = "models/moonshine-small-streaming-de/tokenizer.bin", digest = "5725ad3771a1339802f8cebeda0fa8f7723f5282b1ee726c2544774d7399b9a7" },
+]
+
+[[source]]
+group = "hy-mt3-7b"
+url = "https://huggingface.co/tencent/Hy-MT3-7B-GGUF/resolve/4447cb3fa166b0a9b7219fe942a7fa979ac46423/"
+files = [
+    { path = "models/Hy-MT3-7B-Q4_K_M.gguf", digest = "e08a5098918c6615e1a84fbe714637237bfdc832e17761bdde4bb65878eb17c9", range_size = 5145531232 },
+    { path = "models/hy-mt3-7b/LICENSE.txt", digest = "7a3099d9e85efe74232548b47874c3fafe71c96c" },
+    { path = "models/hy-mt3-7b/README.md", digest = "35287e2b457916b76fb3c65d30f715fe38035b32" },
+    { path = "models/hy-mt3-7b/README_CN.md", digest = "6f0aa9551bf8b11e26a139f62cab6b4f3fc81734" },
+]
+
+[[source]]
+group = "hy-mt3-1.8b"
+url = "https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF/resolve/02969629feae5b30a9c084179517a5de188f8862/"
+files = [
+    { path = "models/Hy-MT3-1.8B-Q4_K_M.gguf", digest = "bae6e591103654ff43ef0de7d1492f6e6df1f955505f6bb2cc52e86fc399a942", range_size = 1348432160 },
+    { path = "models/tencent/LICENSE.txt", digest = "7a3099d9e85efe74232548b47874c3fafe71c96c" },
+    { path = "models/tencent/README.md", digest = "83a689279bf16f709cecf61e25e985e0de47ad4b" },
+]
+
+[[source]]
+group = "translategemma-4b"
+url = "https://huggingface.co/Menterium/translategemma-4b-it-GGUF/resolve/d1709f49e90452b9189e0144cc6826d199616921/"
+files = [
+    { path = "models/translategemma-4b/README.md", digest = "a25c50b9e1132370fae1fbfddd2d5b7262c92abb" },
+    { path = "models/translategemma-4b-it-Q4_K_M.gguf", digest = "e7d9523174272fca61264b339f06d10c6115426267bb0f752b0124084e487b8e", range_size = 2489909312 },
+]
+
+[[source]]
+group = "opus"
+url = "https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-de-zle/resolve/d4db2a2cbaa6c2f1ea57d0ed40924d35767b05f9/"
+files = [
+    { path = "models/opus-mt-tc-big-de-zle/README.md", digest = "4912a2d9dfff0ad843a130d57291e4ef7ed7cf6b" },
+    { path = "models/opus-mt-tc-big-de-zle/config.json", digest = "618684d31af6ee90d0e41a2b510e6aa6f3e63a76" },
+    { path = "models/opus-mt-tc-big-de-zle/generation_config.json", digest = "a8b421570fe4d115d6386015363beca3d6fb85f9" },
+    { path = "models/opus-mt-tc-big-de-zle/source.spm", digest = "dde526685600b958138d2b3863bf9b8be10774bf8a99573aede7db619c9b5eb0" },
+    { path = "models/opus-mt-tc-big-de-zle/target.spm", digest = "3341e4c42304e509ef8068c1b0726be116a8ad90b513c62638db210bf47b4fb6" },
+    { path = "models/opus-mt-tc-big-de-zle/vocab.json", digest = "6e31a5ff0a7c06690d60161ae3b613f955096a4b" },
+]
+
+[[source]]
+group = "opus"
+url = "https://huggingface.co/AndreyPavlenko/opus-mt-tc-big-de-zle/resolve/566a97383b9a7d1aaa7aab7c0022165fbc205d52/"
+files = [
+    { path = "models/opus-mt-tc-big-de-zle/onnx/README.md", digest = "7da79263d0e701a53a0d662d245c4fc3db39b287" },
+    { path = "models/opus-mt-tc-big-de-zle/decoder_model_int8.onnx", digest = "7ca19d62bc422757555172863c42a91859febe6b6c1209566e555f669821fc95", range_size = 228015417 },
+    { path = "models/opus-mt-tc-big-de-zle/encoder_model_int8.onnx", digest = "7e676ddd01d714e3da68824cda1afdcb6e626b2ca39ab9535950ecb107137c4b", range_size = 139622141 },
+    { path = "models/opus-mt-tc-big-de-zle/target_tokenizer.json", digest = "bac809dbbcbb552960aac4d50908f06163da940b" },
+    { path = "models/opus-mt-tc-big-de-zle/tokenizer.json", digest = "1c2d83622e167c0af39f4331da0fa03ce4c201ef" },
+]
+
+[[source]]
+group = "qwen3-4b"
+url = "https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/bc640142c66e1fdd12af0bd68f40445458f3869b/"
+files = [
+    { path = "models/Qwen3-4B-Q4_K_M.gguf", digest = "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5", range_size = 2497280256 },
+    { path = "models/qwen/LICENSE", digest = "6f9739bb281a3d2ade8fb5f6dd6dde597a739c80" },
+    { path = "models/qwen/README.md", digest = "e9c4076ccc6f6961ec6bf4123279607a16b3509d" },
+]
+
+[[source]]
+group = "qwen3.5-4b"
+url = "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/"
+files = [
+    { path = "models/qwen35-4b/README.md", digest = "265d2de0d83ddb04cb105d27413ba83e87bc41dd" },
+    { path = "models/Qwen3.5-4B-Q4_K_M.gguf", digest = "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4", range_size = 2740937888 },
+]
+
+[[source]]
+group = "qwen3.5-9b"
+url = "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/"
+files = [
+    { path = "models/qwen35-9b/README.md", digest = "b876513d670a4d8a0b63b2f3016dea1a5659b245" },
+    { path = "models/Qwen3.5-9B-Q4_K_M.gguf", digest = "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8", range_size = 5680522464 },
+]
+
+[[source]]
+group = "gpt-oss-20b"
+url = "https://huggingface.co/ggml-org/gpt-oss-20b-GGUF/resolve/41e8a94d15d62070b36cf4553a0250717ecf46b8/"
+files = [
+    { path = "models/gpt-oss-20b/README.md", digest = "295fee6ab20a13315cfba14ffba95482f1c6e9fc" },
+    { path = "models/gpt-oss-20b-MXFP4.gguf", digest = "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901", range_size = 12109566624 },
+]
+
+[[source]]
+group = "qwen3-vl-8b"
+url = "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF/resolve/f982a07559d4a2f6c8744d840bf6fccab30eea96/"
+files = [
+    { path = "models/qwen3-vl-8b/README.md", digest = "bf7efc4a86c352d643bc62533c561e1c74dc81c0" },
+    { path = "models/Qwen3-VL-8B-Instruct-Q4_K_M.gguf", digest = "67d1659bfe71b89d50b45a4ad1a9e5b997e5bb16ce5da66a6a6167abd569e9e2", remote = "Qwen3VL-8B-Instruct-Q4_K_M.gguf", range_size = 5027784800 },
+]

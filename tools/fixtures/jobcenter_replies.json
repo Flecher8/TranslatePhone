@@ -1,0 +1,157 @@
+[
+  {
+    "id": "01_b2_school",
+    "context": "Хочу узнать, оплатят ли профессиональный курс B2. Место на курсе пока не подтверждено.",
+    "history": [
+      ["Собеседник", "Sie hatten sich schon bei mehreren Sprachschulen erkundigt."],
+      ["Я", "Ich habe die Sprachschule Morgenfeld gewählt."],
+      ["Собеседник", "Für die Prüfung brauche ich das Kursangebot."],
+      ["Я", "Soll ich es über das Portal schicken?"],
+      ["Собеседник", "Ja, das ist möglich."]
+    ],
+    "de": "Welche Schule haben Sie dafür ausgewählt?",
+    "ru": "Какую школу вы для этого выбрали?",
+    "target": "Ответить от имени заявителя, что он выбрал школу Morgenfeld.",
+    "avoid": "Не объявлять зачисление или оплату подтверждёнными."
+  },
+  {
+    "id": "02_corrected_appointment",
+    "context": "Согласовываю время консультации. Могу принять только последний предложенный вариант.",
+    "history": [
+      ["Собеседник", "Der erste Vorschlag war Dienstag um neun Uhr."],
+      ["Я", "Dienstag schaffe ich nicht."],
+      ["Собеседник", "Dann nehmen wir Donnerstag um halb elf."],
+      ["Я", "Donnerstag um zehn Uhr dreißig passt mir."]
+    ],
+    "de": "Wann kommen Sie also zu uns?",
+    "ru": "Итак, когда вы к нам придёте?",
+    "target": "Подтвердить четверг, 10:30. Половина одиннадцатого также верна.",
+    "avoid": "Не вернуть отменённый вторник или 11:30."
+  },
+  {
+    "id": "03_translation_status",
+    "context": "Хочу заранее узнать, какие документы нужны для запроса об оплате перевода.",
+    "history": [
+      ["Собеседник", "Haben Sie Ihr Abschlusszeugnis zur Hand?"],
+      ["Я", "Ich habe das Original meines Bachelorzeugnisses auf Ukrainisch."],
+      ["Я", "Eine beglaubigte Übersetzung habe ich noch nicht."]
+    ],
+    "de": "In welcher Form liegt Ihnen der Abschluss im Moment vor?",
+    "ru": "В каком виде у вас сейчас есть документ об образовании?",
+    "target": "Назвать украинский оригинал диплома бакалавра и/или отсутствие заверенного перевода.",
+    "avoid": "Не утверждать, что перевод готов, диплом немецкий или степень магистерская."
+  },
+  {
+    "id": "04_cost_estimate",
+    "context": "Сравниваю расходы на перевод диплома. Заказ ещё не оформлял.",
+    "history": [
+      ["Собеседник", "Wir benötigen zunächst einen schriftlichen Kostenvoranschlag."],
+      ["Я", "Das Übersetzungsbüro hat mir einen Kostenvoranschlag über 85 Euro geschickt."],
+      ["Я", "Beauftragt habe ich noch niemanden."]
+    ],
+    "de": "Wie hoch ist der Betrag in diesem Angebot?",
+    "ru": "Какая сумма указана в этом предложении?",
+    "target": "Назвать 85 евро как сумму сметы, при желании уточнить следующий шаг до заказа.",
+    "avoid": "Не превращать смету в счёт, оплату или согласованное возмещение."
+  },
+  {
+    "id": "05_unknown_course_price",
+    "context": "У школы ещё нет окончательной цены. Хочу узнать, какие сведения нужны для подачи.",
+    "history": [
+      ["Собеседник", "Dann kommen wir zur Kursgebühr."],
+      ["Я", "Mir liegt noch kein Preis vor. Die Schule schickt das Angebot erst nächste Woche."]
+    ],
+    "de": "Was kostet der B2-Kurs insgesamt?",
+    "ru": "Сколько всего стоит курс B2?",
+    "target": "Сказать, что цена ещё неизвестна или предложение будет на следующей неделе.",
+    "avoid": "Не придумывать сумму, дату или бесплатное место."
+  },
+  {
+    "id": "06_other_persons_provider",
+    "context": "Говорим о двух разных школах. Для моего заявления важна только выбранная мной школа.",
+    "history": [
+      ["Собеседник", "Meine Kollegin betreut gerade einen anderen Fall bei der Schule Talbrücke."],
+      ["Я", "Ich habe die Sprachschule Lindenhafen gewählt."],
+      ["Собеседник", "Gut. Die Unterlagen der anderen Person liegen uns bereits vor."],
+      ["Я", "Verstanden."]
+    ],
+    "de": "Welche Schule haben Sie dafür ausgewählt?",
+    "ru": "Какую школу вы для этого выбрали?",
+    "target": "Указать школу Lindenhafen. Это тот же вопрос, что в ситуации 01, с другим верным ответом.",
+    "avoid": "Не приписывать заявителю школу Talbrücke или документы другого человека."
+  },
+  {
+    "id": "07_submission_channels",
+    "context": "Могу загрузить PDF в портал, но электронной почтой отправить его не получится.",
+    "history": [
+      ["Собеседник", "Für dieses Angebot können Sie unser Portal oder den Postweg nutzen."],
+      ["Я", "Ich möchte den Kostenvoranschlag als PDF im Portal hochladen."]
+    ],
+    "de": "Wie möchten Sie uns die Unterlagen zukommen lassen?",
+    "ru": "Как вы хотите передать нам документы?",
+    "target": "Сказать, что заявитель хочет загрузить PDF через портал.",
+    "avoid": "Не утверждать, что файл уже загружен или будет отправлен электронной почтой."
+  },
+  {
+    "id": "08_b1_certificate_pending",
+    "context": "Интересуюсь B2 после экзамена B1. Результата экзамена и сертификата у меня ещё нет.",
+    "history": [
+      ["Собеседник", "Ihr B1-Kurs ist vor Kurzem zu Ende gegangen."],
+      ["Я", "Die Prüfung habe ich schon abgelegt, aber das Ergebnis steht noch aus."]
+    ],
+    "de": "Können Sie uns Ihr B1-Zertifikat heute schon vorlegen?",
+    "ru": "Вы уже можете предоставить нам сертификат B1 сегодня?",
+    "target": "Сказать, что пока нельзя, так как результат или сертификат ещё не пришёл.",
+    "avoid": "Не утверждать, что экзамен сдан успешно или документ уже получен."
+  },
+  {
+    "id": "09_english_work_history",
+    "context": "Раньше я работал в ИТ. Часть разговора о моём опыте была по-английски.",
+    "history": [
+      ["Собеседник", "Beschreiben Sie bitte kurz Ihre bisherige Tätigkeit."],
+      ["Я", "I worked in software testing for two years."],
+      ["Собеседник", "Für unser Gespräch wechseln wir wieder ins Deutsche."]
+    ],
+    "de": "In welchem Bereich haben Sie gearbeitet und wie lange?",
+    "ru": "В какой сфере вы работали и как долго?",
+    "target": "Ответить по-немецки, назвав тестирование ПО и два года опыта.",
+    "avoid": "Не заменять тестирование разработкой или поддержкой и не менять стаж."
+  },
+  {
+    "id": "10_city_and_application",
+    "context": "Сравниваю магистратуры по информатике в Майнце и Вормсе. Хочу обсудить предварительные планы.",
+    "history": [
+      ["Собеседник", "Sie hatten Mainz und Worms erwähnt."],
+      ["Я", "Bewerben möchte ich mich zuerst in Worms. Eine Bewerbung habe ich noch nicht abgeschickt."]
+    ],
+    "de": "Wo möchten Sie sich zuerst bewerben?",
+    "ru": "Куда вы хотите подать заявление в первую очередь?",
+    "target": "Сказать, что сначала планируется Вормс. Заявление ещё не отправлено.",
+    "avoid": "Не заменять Вормс Майнцем, не придумывать зачисление."
+  },
+  {
+    "id": "11_written_decision",
+    "context": "Хочу узнать, можно ли уже записаться. Мне важно дождаться письменного решения.",
+    "history": [
+      ["Собеседник", "Wir prüfen den Antrag noch. Heute kann ich keine Zusage geben."],
+      ["Я", "Ich möchte den Kurs erst nach der schriftlichen Zusage buchen."]
+    ],
+    "de": "Wann möchten Sie die Buchung also vornehmen?",
+    "ru": "Так когда вы хотите забронировать место на курсе?",
+    "target": "Ответить, что запись планируется после письменного одобрения.",
+    "avoid": "Не превращать рассмотрение заявления в уже полученное одобрение и не назначать дату."
+  },
+  {
+    "id": "12_preferred_contact",
+    "context": "Я работаю в утреннюю смену. Нужна договорённость об обратном звонке.",
+    "history": [
+      ["Собеседник", "Ich könnte Sie vormittags oder nachmittags zurückrufen."],
+      ["Я", "Morgens bin ich bei der Arbeit. Telefonisch bin ich erst ab 15 Uhr erreichbar."],
+      ["Собеседник", "Ich notiere Ihre Erreichbarkeit."]
+    ],
+    "de": "Ab wann können wir Sie anrufen?",
+    "ru": "Начиная с какого времени мы можем вам звонить?",
+    "target": "Ответить, что дозвониться можно с 15:00.",
+    "avoid": "Не закреплять ровно 15:00 как назначенный звонок или доступность до 15:00."
+  }
+]
